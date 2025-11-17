@@ -1,0 +1,4 @@
+Conflict
+Fight
+Battle
+Disagreement
